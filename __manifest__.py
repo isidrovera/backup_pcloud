@@ -7,6 +7,7 @@
         Este módulo permite realizar copias de seguridad de la base de datos en pCloud.
     """,
     'author': 'Isidro',
+    'license': 'LGPL-3',
     'depends': ['base', 'web', 'portal', 'website'],
     'data': [
         'security/ir.access.csv',
